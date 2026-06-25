@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Spreadsheet Data Dashboard",
+  "description": "An interactive, multi-view data visualization dashboard powered by real-time Google Sheets integration, supporting multiple chart types, automated analysis, and filtering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
